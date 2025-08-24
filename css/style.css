@@ -1,0 +1,13 @@
+p{
+    font-family:'Times New Roman', Times, serif;
+}
+
+button{
+    background-color: blue;
+    padding: 30px 80px;
+    color: white;
+}
+button:hover{
+    background-color: green;
+
+}
